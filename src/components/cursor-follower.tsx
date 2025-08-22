@@ -25,13 +25,13 @@ export function CursorFollower() {
 
   return (
     <div
-      className="pointer-events-none fixed -translate-x-1/2 -translate-y-1/2 rounded-full z-[9999] blur-2xl"
+      className="pointer-events-none fixed -translate-x-1/2 -translate-y-1/2 rounded-full z-[9999] blur-xl"
       style={{
         left: `${position.x}px`,
         top: `${position.y}px`,
-        width: '120px',
-        height: '120px',
-        background: 'radial-gradient(circle, hsla(140, 70%, 20%, 0.8) 0%, transparent 70%)',
+        width: '80px',
+        height: '80px',
+        background: 'radial-gradient(circle, hsla(140, 70%, 15%, 0.95) 0%, transparent 70%)',
         transition: 'transform 0.1s ease-out',
       }}
     />
