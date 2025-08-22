@@ -6,6 +6,7 @@ import { Footer } from '@/components/layout/footer';
 import { Toaster } from "@/components/ui/toaster";
 import { CursorFollower } from '@/components/cursor-follower';
 import { CursorProvider } from '@/context/cursor-context';
+import { Loader } from '@/components/loader';
 
 export const metadata: Metadata = {
   title: 'CyberSafe Navigator',
@@ -28,6 +29,7 @@ export default function RootLayout({
       <body className="font-body antialiased">
         <ThemeProvider>
           <CursorProvider>
+            <Loader />
             <CursorFollower />
             <div className="relative flex min-h-dvh flex-col bg-background">
               <Header />
