@@ -2,8 +2,15 @@
 
 import { useState, useEffect, useContext } from 'react';
 import { CursorContext } from '@/context/cursor-context';
-import { Shield } from 'lucide-react';
+import { Shield, Lock, Lightbulb, Bot } from 'lucide-react';
 import { cn } from '@/lib/utils';
+
+const iconMap = {
+    lock: <Lock className="w-full h-full text-primary animate-pulse" />,
+    lightbulb: <Lightbulb className="w-full h-full text-primary animate-pulse" />,
+    bot: <Bot className="w-full h-full text-primary animate-pulse" />,
+    shield: <Shield className="w-full h-full text-primary animate-pulse" />,
+};
 
 export function CursorFollower() {
   const [position, setPosition] = useState({ x: -200, y: -200 });
@@ -27,13 +34,14 @@ export function CursorFollower() {
     return null;
   }
 
-  const isIcon = cursorType === 'icon';
+  const isIcon = cursorType !== 'default';
+  const IconComponent = isIcon ? iconMap[cursorType as keyof typeof iconMap] : null;
 
   return (
     <div
       className={cn(
         "pointer-events-none fixed -translate-x-1/2 -translate-y-1/2 z-[9999] transition-all duration-300 ease-out",
-        isIcon ? "w-16 h-16" : "w-8 h-8 rounded-full blur-md"
+        isIcon ? "w-16 h-16" : "w-6 h-6 rounded-full blur-sm"
       )}
       style={{
         left: `${position.x}px`,
@@ -41,9 +49,7 @@ export function CursorFollower() {
         background: !isIcon ? 'radial-gradient(circle, hsla(140, 80%, 60%, 0.8) 0%, transparent 70%)' : 'transparent',
       }}
     >
-        {isIcon && (
-            <Shield className="w-full h-full text-primary animate-pulse" />
-        )}
+        {isIcon && IconComponent}
     </div>
   );
 }

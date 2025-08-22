@@ -7,15 +7,23 @@ import { ShieldCheck, Lock, Lightbulb, Bot, Wifi, Save, Settings, Router, MailWa
 import Link from 'next/link';
 import Image from 'next/image';
 import { Marquee } from '@/components/marquee';
-import { CursorContext } from '@/context/cursor-context';
+import { CursorContext, CursorType } from '@/context/cursor-context';
 
-const features = [
+const features: {
+  icon: JSX.Element;
+  title: string;
+  description: string;
+  link: string;
+  cta: string;
+  cursorType: CursorType;
+}[] = [
   {
     icon: <Lock className="h-8 w-8 text-primary" />,
     title: 'Password Checker',
     description: 'Test the strength of your passwords and get tips to make them stronger.',
     link: '/tools/password-checker',
     cta: 'Check a password',
+    cursorType: 'lock',
   },
   {
     icon: <Lightbulb className="h-8 w-8 text-primary" />,
@@ -23,6 +31,7 @@ const features = [
     description: 'Get random, actionable tips to improve your online security habits.',
     link: '/tools/security-tips',
     cta: 'Get a tip',
+    cursorType: 'lightbulb',
   },
   {
     icon: <Bot className="h-8 w-8 text-primary" />,
@@ -30,6 +39,7 @@ const features = [
     description: 'Receive custom cybersecurity advice based on your online behavior.',
     link: '/tools/personalized-advice',
     cta: 'Get advice',
+    cursorType: 'bot',
   },
 ];
 
@@ -108,7 +118,7 @@ export default function Home() {
               <Card 
                 key={feature.title} 
                 className="flex flex-col text-center items-center p-6 border-2 border-transparent hover:border-primary hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 bg-card"
-                onMouseEnter={() => setCursorType('icon')}
+                onMouseEnter={() => setCursorType(feature.cursorType)}
                 onMouseLeave={() => setCursorType('default')}
               >
                 <CardHeader className="items-center">

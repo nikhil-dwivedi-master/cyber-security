@@ -2,7 +2,7 @@
 
 import React, { createContext, useState, useMemo } from 'react';
 
-type CursorType = 'default' | 'icon';
+export type CursorType = 'default' | 'shield' | 'lock' | 'lightbulb' | 'bot';
 
 type CursorContextType = {
   cursorType: CursorType;
