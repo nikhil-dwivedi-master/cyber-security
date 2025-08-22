@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState, useMemo } from 'react';
@@ -9,9 +10,9 @@ import { CheckCircle, XCircle, Eye, EyeOff } from 'lucide-react';
 const strengthLevels = {
   0: { text: 'Very Weak', color: 'bg-red-500', textColor: 'text-red-500' },
   1: { text: 'Weak', color: 'bg-orange-500', textColor: 'text-orange-500' },
-  2: { text: 'Medium', color: 'bg-yellow-500', textColor: 'text-yellow-500' },
+  2: { text: 'Medium', color: 'bg-orange-500', textColor: 'text-orange-500' },
   3: { text: 'Strong', color: 'bg-green-500', textColor: 'text-green-500' },
-  4: { text: 'Very Strong', color: 'bg-emerald-500', textColor: 'text-emerald-500' },
+  4: { text: 'Very Strong', color: 'bg-green-500', textColor: 'text-green-500' },
 };
 
 export default function PasswordCheckerPage() {
