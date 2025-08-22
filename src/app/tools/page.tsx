@@ -1,6 +1,6 @@
 import { Card, CardHeader, CardTitle, CardDescription, CardContent, CardFooter } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
-import { Lock, Lightbulb, Bot, ArrowRight } from 'lucide-react';
+import { Lock, Lightbulb, Bot, ArrowRight, UserCheck } from 'lucide-react';
 import Link from 'next/link';
 
 const tools = [
@@ -22,6 +22,12 @@ const tools = [
     description: 'Our AI-powered tool analyzes your online habits to provide tailored cybersecurity advice, helping you address your specific vulnerabilities.',
     link: '/tools/personalized-advice',
   },
+  {
+    icon: <UserCheck className="h-10 w-10 text-primary" />,
+    title: 'Authentication',
+    description: 'Secure your account and manage your login sessions. Start by creating an account or logging in.',
+    link: '/tools/auth',
+  },
 ];
 
 export default function ToolsPage() {
@@ -33,7 +39,7 @@ export default function ToolsPage() {
           A collection of powerful, user-friendly tools designed to protect and empower you in the digital world.
         </p>
       </div>
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-16">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mt-16">
         {tools.map((tool) => (
           <Card key={tool.title} className="flex flex-col bg-card hover:bg-secondary/50 transition-colors duration-300">
             <CardHeader className="items-center text-center">
