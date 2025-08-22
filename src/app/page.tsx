@@ -1,9 +1,13 @@
+"use client";
+
+import { useContext } from 'react';
 import { Button } from '@/components/ui/button';
 import { Card, CardHeader, CardTitle, CardDescription, CardContent, CardFooter } from '@/components/ui/card';
 import { ShieldCheck, Lock, Lightbulb, Bot, Wifi, Save, Settings, Router, MailWarning, DownloadCloud, Fingerprint, KeyRound, Smartphone, ShieldAlert } from 'lucide-react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { Marquee } from '@/components/marquee';
+import { CursorContext } from '@/context/cursor-context';
 
 const features = [
   {
@@ -53,6 +57,8 @@ const marqueeItems2 = [
 
 
 export default function Home() {
+  const { setCursorType } = useContext(CursorContext);
+
   return (
     <div className="flex flex-col items-center">
       <section className="w-full relative">
@@ -99,7 +105,12 @@ export default function Home() {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {features.map((feature) => (
-              <Card key={feature.title} className="flex flex-col text-center items-center p-6 border-2 border-transparent hover:border-primary hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 bg-card">
+              <Card 
+                key={feature.title} 
+                className="flex flex-col text-center items-center p-6 border-2 border-transparent hover:border-primary hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 bg-card"
+                onMouseEnter={() => setCursorType('icon')}
+                onMouseLeave={() => setCursorType('default')}
+              >
                 <CardHeader className="items-center">
                   <div className="p-4 bg-primary/10 rounded-full">
                     {feature.icon}
