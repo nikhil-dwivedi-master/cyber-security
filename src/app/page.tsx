@@ -1,8 +1,9 @@
 import { Button } from '@/components/ui/button';
 import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '@/components/ui/card';
-import { ShieldCheck, Lock, Lightbulb, Bot } from 'lucide-react';
+import { ShieldCheck, Lock, Lightbulb, Bot, Wifi, Save, Settings, Router, MailWarning, DownloadCloud } from 'lucide-react';
 import Link from 'next/link';
 import Image from 'next/image';
+import { Marquee } from '@/components/marquee';
 
 const features = [
   {
@@ -23,6 +24,17 @@ const features = [
     description: 'Receive custom cybersecurity advice based on your online behavior.',
     link: '/tools/personalized-advice',
   },
+];
+
+const marqueeItems = [
+  { icon: <ShieldCheck />, text: 'Enable 2FA Everywhere' },
+  { icon: <Lock />, text: 'Use Strong, Unique Passwords' },
+  { icon: <MailWarning />, text: 'Beware of Phishing Emails' },
+  { icon: <DownloadCloud />, text: 'Keep Your Software Updated' },
+  { icon: <Wifi />, text: 'Use a VPN on Public Wi-Fi' },
+  { icon: <Save />, text: 'Regularly Backup Your Data' },
+  { icon: <Settings />, text: 'Review Privacy Settings' },
+  { icon: <Router />, text: 'Secure Your Home Network' },
 ];
 
 export default function Home() {
@@ -58,7 +70,11 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="features" className="w-full py-20 md:py-28 bg-secondary">
+      <section className="w-full py-8 bg-secondary/50 border-y">
+        <Marquee items={marqueeItems} />
+      </section>
+
+      <section id="features" className="w-full py-20 md:py-28 bg-background">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
             <h2 className="font-headline text-3xl md:text-4xl font-bold">Our Features</h2>
@@ -87,7 +103,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="w-full py-20 md:py-28">
+      <section className="w-full py-20 md:py-28 bg-secondary">
         <div className="container mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
             <div className="pr-8">
                 <ShieldCheck className="h-12 w-12 text-primary mb-4" />
