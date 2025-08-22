@@ -29,9 +29,9 @@ export function CursorFollower() {
       style={{
         left: `${position.x}px`,
         top: `${position.y}px`,
-        width: '80px',
-        height: '80px',
-        background: 'radial-gradient(circle, hsla(140, 70%, 15%, 0.95) 0%, transparent 70%)',
+        width: '40px',
+        height: '40px',
+        background: 'radial-gradient(circle, hsla(120, 100%, 50%, 0.9) 0%, transparent 70%)',
         transition: 'transform 0.1s ease-out',
       }}
     />
