@@ -117,7 +117,7 @@ export default function Home() {
             {features.map((feature) => (
               <Card 
                 key={feature.title} 
-                className="flex flex-col text-center items-center p-6 border-2 border-transparent hover:border-primary hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 bg-card"
+                className="flex flex-col text-center items-center p-6 border-2 border-transparent hover:border-primary hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 bg-card hover:bg-secondary/50"
                 onMouseEnter={() => setCursorType(feature.cursorType)}
                 onMouseLeave={() => setCursorType('default')}
               >
