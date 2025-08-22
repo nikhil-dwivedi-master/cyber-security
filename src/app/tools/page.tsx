@@ -1,6 +1,6 @@
 import { Card, CardHeader, CardTitle, CardDescription, CardContent, CardFooter } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
-import { Lock, Lightbulb, Bot } from 'lucide-react';
+import { Lock, Lightbulb, Bot, ArrowRight } from 'lucide-react';
 import Link from 'next/link';
 
 const tools = [
@@ -35,17 +35,21 @@ export default function ToolsPage() {
       </div>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-16">
         {tools.map((tool) => (
-          <Card key={tool.title} className="flex flex-col">
+          <Card key={tool.title} className="flex flex-col bg-card hover:bg-secondary/50 transition-colors duration-300">
             <CardHeader className="items-center text-center">
-              {tool.icon}
+              <div className="p-4 bg-primary/10 rounded-full my-4">
+                {tool.icon}
+              </div>
               <CardTitle className="font-headline mt-4 text-2xl">{tool.title}</CardTitle>
             </CardHeader>
             <CardContent className="flex-grow">
               <CardDescription className="text-center">{tool.description}</CardDescription>
             </CardContent>
-            <CardFooter className="justify-center">
+            <CardFooter className="justify-center pt-4">
               <Button asChild>
-                <Link href={tool.link}>Launch Tool</Link>
+                <Link href={tool.link}>
+                  Launch Tool <ArrowRight className="ml-2 h-4 w-4" />
+                </Link>
               </Button>
             </CardFooter>
           </Card>

@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle, CardFooter } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
-import { Lightbulb } from 'lucide-react';
+import { Lightbulb, RotateCw } from 'lucide-react';
 
 const tips = [
   "Use a password manager to create and store unique, complex passwords for every account.",
@@ -36,21 +36,22 @@ export default function SecurityTipsPage() {
 
   return (
     <div className="container mx-auto px-4 py-12 md:py-20 flex justify-center">
-      <Card className="w-full max-w-2xl">
-        <CardHeader className="text-center">
-            <div className="flex justify-center mb-4">
+      <Card className="w-full max-w-2xl shadow-lg">
+        <CardHeader className="text-center items-center">
+            <div className="p-4 bg-primary/10 rounded-full mb-4">
                 <Lightbulb className="h-12 w-12 text-primary"/>
             </div>
           <CardTitle className="font-headline text-3xl md:text-4xl">Security Tips Generator</CardTitle>
           <CardDescription>Get a new tip to boost your digital safety.</CardDescription>
         </CardHeader>
-        <CardContent className="text-center min-h-[120px] flex items-center justify-center">
+        <CardContent className="text-center min-h-[150px] flex items-center justify-center p-8">
           <p className={`text-lg md:text-xl font-medium transition-opacity duration-300 ${isFading ? 'opacity-0' : 'opacity-100'}`}>
             &ldquo;{tips[currentTipIndex]}&rdquo;
           </p>
         </CardContent>
         <CardFooter className="justify-center">
           <Button onClick={generateNewTip} size="lg">
+            <RotateCw className="mr-2 h-4 w-4" />
             Generate New Tip
           </Button>
         </CardFooter>
