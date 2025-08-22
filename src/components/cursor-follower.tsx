@@ -31,7 +31,7 @@ export function CursorFollower() {
         top: `${position.y}px`,
         width: '120px',
         height: '120px',
-        background: 'radial-gradient(circle, hsla(140, 70%, 40%, 0.6) 0%, transparent 70%)',
+        background: 'radial-gradient(circle, hsla(140, 70%, 20%, 0.8) 0%, transparent 70%)',
         transition: 'transform 0.1s ease-out',
       }}
     />
