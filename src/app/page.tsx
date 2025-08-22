@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useContext } from 'react';
@@ -72,14 +73,15 @@ export default function Home() {
   return (
     <div className="flex flex-col items-center">
       <section className="w-full relative">
-        <div className="absolute inset-0">
-            <Image 
-                src="https://placehold.co/1920x1080.png"
-                alt="Cybersecurity background"
-                fill
-                className="opacity-10 object-cover"
+        <div className="absolute inset-0 overflow-hidden">
+            <video
+                autoPlay
+                loop
+                muted
+                playsInline
+                className="w-full h-full object-cover opacity-20"
+                src="https://static.videezy.com/system/resources/previews/000/044/225/original/4k-abstract-futuristic-technology-background-with-hexagon-grid.mp4"
                 data-ai-hint="cybersecurity network"
-                priority
             />
             <div className="absolute inset-0 bg-gradient-to-b from-background via-transparent to-background" />
         </div>
