@@ -1,6 +1,6 @@
 import { Button } from '@/components/ui/button';
-import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '@/components/ui/card';
-import { ShieldCheck, Lock, Lightbulb, Bot, Wifi, Save, Settings, Router, MailWarning, DownloadCloud } from 'lucide-react';
+import { Card, CardHeader, CardTitle, CardDescription, CardContent, CardFooter } from '@/components/ui/card';
+import { ShieldCheck, Lock, Lightbulb, Bot, Wifi, Save, Settings, Router, MailWarning, DownloadCloud, Fingerprint, KeyRound, Smartphone, ShieldAlert } from 'lucide-react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { Marquee } from '@/components/marquee';
@@ -11,18 +11,21 @@ const features = [
     title: 'Password Checker',
     description: 'Test the strength of your passwords and get tips to make them stronger.',
     link: '/tools/password-checker',
+    cta: 'Check a password',
   },
   {
     icon: <Lightbulb className="h-8 w-8 text-primary" />,
     title: 'Security Tips',
     description: 'Get random, actionable tips to improve your online security habits.',
     link: '/tools/security-tips',
+    cta: 'Get a tip',
   },
   {
     icon: <Bot className="h-8 w-8 text-primary" />,
     title: 'Personalized Advice',
     description: 'Receive custom cybersecurity advice based on your online behavior.',
     link: '/tools/personalized-advice',
+    cta: 'Get advice',
   },
 ];
 
@@ -37,6 +40,18 @@ const marqueeItems = [
   { icon: <Router />, text: 'Secure Your Home Network' },
 ];
 
+const marqueeItems2 = [
+    { icon: <Fingerprint />, text: 'Use Biometric Locks' },
+    { icon: <KeyRound />, text: 'Use a Password Manager' },
+    { icon: <Smartphone />, text: 'Be Wary of Public Chargers' },
+    { icon: <ShieldAlert />, text: 'Recognize Social Engineering' },
+    { icon: <Lock />, text: 'Lock Your Devices' },
+    { icon: <Wifi />, text: 'Avoid Open Wi-Fi for Sensitive Tasks' },
+    { icon: <DownloadCloud />, text: 'Download from Official Stores' },
+    { icon: <Settings />, text: 'Manage App Permissions' },
+];
+
+
 export default function Home() {
   return (
     <div className="flex flex-col items-center">
@@ -45,10 +60,10 @@ export default function Home() {
             <Image 
                 src="https://placehold.co/1920x1080.png"
                 alt="Cybersecurity background"
-                layout="fill"
-                objectFit="cover"
-                className="opacity-10"
+                fill
+                className="opacity-10 object-cover"
                 data-ai-hint="cybersecurity network"
+                priority
             />
             <div className="absolute inset-0 bg-gradient-to-b from-background via-transparent to-background" />
         </div>
@@ -72,6 +87,8 @@ export default function Home() {
 
       <section className="w-full py-8 bg-secondary/50 border-y">
         <Marquee items={marqueeItems} />
+        <div className="h-4"></div>
+        <Marquee items={marqueeItems2} direction='right' />
       </section>
 
       <section id="features" className="w-full py-20 md:py-28 bg-background">
@@ -82,7 +99,7 @@ export default function Home() {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {features.map((feature) => (
-              <Card key={feature.title} className="flex flex-col text-center items-center p-6 border-2 border-transparent hover:border-primary hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+              <Card key={feature.title} className="flex flex-col text-center items-center p-6 border-2 border-transparent hover:border-primary hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 bg-card">
                 <CardHeader className="items-center">
                   <div className="p-4 bg-primary/10 rounded-full">
                     {feature.icon}
@@ -92,11 +109,11 @@ export default function Home() {
                 <CardContent className="flex-grow">
                   <CardDescription>{feature.description}</CardDescription>
                 </CardContent>
-                <div className="mt-auto">
-                   <Button asChild variant="link">
-                    <Link href={feature.link}>Try it now &rarr;</Link>
+                <CardFooter>
+                   <Button asChild variant="secondary" className="mt-4">
+                    <Link href={feature.link}>{feature.cta} &rarr;</Link>
                   </Button>
-                </div>
+                </CardFooter>
               </Card>
             ))}
           </div>
@@ -117,11 +134,11 @@ export default function Home() {
             </div>
             <div className="flex justify-center">
                 <Image
-                    src="https://placehold.co/600x600.png"
+                    src="https://placehold.co/500x500.png"
                     alt="Security professional at work"
                     width={500}
                     height={500}
-                    className="rounded-lg shadow-2xl"
+                    className="rounded-full shadow-2xl aspect-square object-cover"
                     data-ai-hint="security professional"
                 />
             </div>
