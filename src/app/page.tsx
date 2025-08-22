@@ -36,7 +36,7 @@ export default function Home() {
                 layout="fill"
                 objectFit="cover"
                 className="opacity-10"
-                data-ai-hint="abstract technology"
+                data-ai-hint="cybersecurity network"
             />
             <div className="absolute inset-0 bg-gradient-to-b from-background via-transparent to-background" />
         </div>
@@ -102,11 +102,11 @@ export default function Home() {
             <div className="flex justify-center">
                 <Image
                     src="https://placehold.co/600x600.png"
-                    alt="Cybersecurity team"
+                    alt="Security professional at work"
                     width={500}
                     height={500}
                     className="rounded-lg shadow-2xl"
-                    data-ai-hint="team collaboration"
+                    data-ai-hint="security professional"
                 />
             </div>
         </div>

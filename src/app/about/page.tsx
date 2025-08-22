@@ -3,10 +3,10 @@ import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import Image from 'next/image';
 
 const teamMembers = [
-  { name: 'Alice Johnson', role: 'Founder & CEO', avatar: 'https://placehold.co/100x100.png', hint: 'woman portrait' },
-  { name: 'Bob Williams', role: 'Lead Security Analyst', avatar: 'https://placehold.co/100x100.png', hint: 'man portrait' },
-  { name: 'Charlie Brown', role: 'Head of AI Development', avatar: 'https://placehold.co/100x100.png', hint: 'person smiling' },
-  { name: 'Diana Miller', role: 'UX/UI Designer', avatar: 'https://placehold.co/100x100.png', hint: 'woman smiling' },
+  { name: 'Alice Johnson', role: 'Founder & CEO', avatar: 'https://placehold.co/100x100.png', hint: 'professional woman' },
+  { name: 'Bob Williams', role: 'Lead Security Analyst', avatar: 'https://placehold.co/100x100.png', hint: 'professional man' },
+  { name: 'Charlie Brown', role: 'Head of AI Development', avatar: 'https://placehold.co/100x100.png', hint: 'tech expert' },
+  { name: 'Diana Miller', role: 'UX/UI Designer', avatar: 'https://placehold.co/100x100.png', hint: 'creative designer' },
 ];
 
 export default function AboutPage() {
@@ -28,7 +28,7 @@ export default function AboutPage() {
               width={600}
               height={400}
               className="rounded-xl shadow-2xl transform hover:scale-105 transition-transform duration-300"
-              data-ai-hint="team brainstorming"
+              data-ai-hint="diverse team working"
             />
           </div>
           <div>
@@ -53,7 +53,7 @@ export default function AboutPage() {
               width={600}
               height={400}
               className="rounded-xl shadow-2xl transform hover:scale-105 transition-transform duration-300"
-              data-ai-hint="futuristic technology"
+              data-ai-hint="glowing data visualization"
             />
           </div>
         </div>
