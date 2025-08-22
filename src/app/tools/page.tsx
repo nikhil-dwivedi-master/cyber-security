@@ -32,7 +32,7 @@ const tools = [
 
 export default function ToolsPage() {
   return (
-    <div className="container mx-auto px-4 py-12 md:py-20">
+    <div className="container mx-auto px-4 py-12 md:py-20 animate-fade-in-up">
       <div className="text-center">
         <h1 className="font-headline text-4xl md:text-5xl font-bold tracking-tight">Our Security Suite</h1>
         <p className="mt-4 text-lg text-muted-foreground max-w-3xl mx-auto">
@@ -40,8 +40,12 @@ export default function ToolsPage() {
         </p>
       </div>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mt-16">
-        {tools.map((tool) => (
-          <Card key={tool.title} className="flex flex-col bg-card hover:bg-secondary/50 transition-colors duration-300">
+        {tools.map((tool, index) => (
+          <Card 
+            key={tool.title} 
+            className="flex flex-col bg-card hover:bg-secondary/50 transition-all duration-300 transform hover:-translate-y-2 animate-fade-in-up"
+            style={{ animationDelay: `${index * 150}ms` }}
+          >
             <CardHeader className="items-center text-center">
               <div className="p-4 bg-primary/10 rounded-full my-4">
                 {tool.icon}

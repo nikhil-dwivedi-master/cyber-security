@@ -11,7 +11,7 @@ const teamMembers = [
 
 export default function AboutPage() {
   return (
-    <div className="bg-background">
+    <div className="bg-background animate-fade-in-up">
       <div className="container mx-auto px-4 py-12 md:py-20">
         <div className="text-center max-w-4xl mx-auto">
           <h1 className="font-headline text-4xl md:text-5xl font-bold tracking-tight">About CyberSafe Navigator</h1>
@@ -67,8 +67,12 @@ export default function AboutPage() {
             <p className="mt-2 text-muted-foreground max-w-2xl mx-auto">The experts dedicated to your digital safety. We're a passionate group of developers, designers, and security analysts.</p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mt-12">
-            {teamMembers.map((member) => (
-              <Card key={member.name} className="text-center border-0 bg-transparent shadow-none hover:bg-card transition-colors group">
+            {teamMembers.map((member, index) => (
+              <Card 
+                key={member.name} 
+                className="text-center border-0 bg-transparent shadow-none hover:bg-card transition-all group duration-300 animate-fade-in-up"
+                style={{ animationDelay: `${index * 150}ms` }}
+              >
                 <CardHeader className="items-center">
                   <Avatar className="w-32 h-32 mb-4 border-4 border-transparent group-hover:border-primary transition-colors">
                     <AvatarImage src={member.avatar} alt={member.name} data-ai-hint={member.hint} />

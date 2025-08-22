@@ -86,13 +86,13 @@ export default function Home() {
             <div className="absolute inset-0 bg-gradient-to-b from-background via-transparent to-background" />
         </div>
         <div className="container mx-auto text-center px-4 py-24 md:py-40 relative">
-          <h1 className="font-headline text-4xl md:text-6xl font-bold tracking-tighter mb-4">
+          <h1 className="font-headline text-4xl md:text-6xl font-bold tracking-tighter mb-4 animate-fade-in-up">
             Navigate the Digital World Safely
           </h1>
-          <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto mb-8">
+          <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto mb-8 animate-fade-in-up" style={{ animationDelay: '200ms' }}>
             CyberSafe Navigator provides you with the tools and knowledge to protect yourself from online threats.
           </p>
-          <div className="flex justify-center gap-4">
+          <div className="flex justify-center gap-4 animate-fade-in-up" style={{ animationDelay: '400ms' }}>
             <Button asChild size="lg">
               <Link href="/tools">Explore Tools</Link>
             </Button>
@@ -111,15 +111,16 @@ export default function Home() {
 
       <section id="features" className="w-full py-20 md:py-28 bg-background">
         <div className="container mx-auto px-4">
-          <div className="text-center mb-12">
+          <div className="text-center mb-12 animate-fade-in-up">
             <h2 className="font-headline text-3xl md:text-4xl font-bold">Our Features</h2>
             <p className="text-muted-foreground mt-2 max-w-2xl mx-auto">Essential tools to secure your digital life. We provide simple, effective solutions to complex cybersecurity challenges.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {features.map((feature) => (
+            {features.map((feature, index) => (
               <Card 
                 key={feature.title} 
-                className="flex flex-col text-center items-center p-6 border-2 border-transparent hover:border-primary hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 bg-card hover:bg-secondary/50"
+                className="flex flex-col text-center items-center p-6 border-2 border-transparent hover:border-primary hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 bg-card hover:bg-secondary/50 animate-fade-in-up"
+                style={{ animationDelay: `${index * 200}ms` }}
                 onMouseEnter={() => setCursorType(feature.cursorType)}
                 onMouseLeave={() => setCursorType('default')}
               >
@@ -145,7 +146,7 @@ export default function Home() {
 
       <section className="w-full py-20 md:py-28 bg-secondary">
         <div className="container mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
-            <div className="pr-8">
+            <div className="pr-8 animate-fade-in-up" style={{ animationDelay: '100ms' }}>
                 <ShieldCheck className="h-12 w-12 text-primary mb-4" />
                 <h2 className="font-headline text-3xl md:text-4xl font-bold">Your Trusted Security Partner</h2>
                 <p className="text-muted-foreground mt-4 text-lg">
@@ -155,7 +156,7 @@ export default function Home() {
                     <Link href="/about">Meet The Team</Link>
                 </Button>
             </div>
-            <div className="flex justify-center">
+            <div className="flex justify-center animate-fade-in-up" style={{ animationDelay: '300ms' }}>
                 <Image
                     src="https://placehold.co/500x500.png"
                     alt="Security professional at work"

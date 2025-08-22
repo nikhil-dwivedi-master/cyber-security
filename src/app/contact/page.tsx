@@ -43,7 +43,7 @@ export default function ContactPage() {
   }
 
   return (
-    <div className="container mx-auto px-4 py-12 md:py-20">
+    <div className="container mx-auto px-4 py-12 md:py-20 animate-fade-in-up">
       <div className="text-center">
         <h1 className="font-headline text-4xl md:text-5xl font-bold tracking-tight">Get In Touch</h1>
         <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
@@ -55,7 +55,7 @@ export default function ContactPage() {
         <div className="space-y-8">
             <h2 className="font-headline text-3xl font-semibold">Contact Information</h2>
             <div className="space-y-6">
-              <div className="flex items-start gap-4">
+              <div className="flex items-start gap-4 animate-fade-in-up" style={{ animationDelay: '100ms' }}>
                 <div className="p-3 bg-primary/10 rounded-full text-primary"><Mail className="h-6 w-6" /></div>
                 <div>
                   <h3 className="font-semibold text-lg">Email</h3>
@@ -63,7 +63,7 @@ export default function ContactPage() {
                   <a href="mailto:contact@cybersafenavigator.com" className="text-primary hover:underline">contact@cybersafenavigator.com</a>
                 </div>
               </div>
-              <div className="flex items-start gap-4">
+              <div className="flex items-start gap-4 animate-fade-in-up" style={{ animationDelay: '200ms' }}>
                 <div className="p-3 bg-primary/10 rounded-full text-primary"><Phone className="h-6 w-6" /></div>
                 <div>
                   <h3 className="font-semibold text-lg">Phone</h3>
@@ -71,7 +71,7 @@ export default function ContactPage() {
                   <a href="tel:1234567890" className="text-primary hover:underline">(123) 456-7890</a>
                 </div>
               </div>
-              <div className="flex items-start gap-4">
+              <div className="flex items-start gap-4 animate-fade-in-up" style={{ animationDelay: '300ms' }}>
                 <div className="p-3 bg-primary/10 rounded-full text-primary"><MapPin className="h-6 w-6" /></div>
                 <div>
                   <h3 className="font-semibold text-lg">Office</h3>
@@ -81,7 +81,7 @@ export default function ContactPage() {
               </div>
             </div>
         </div>
-        <Card className="shadow-lg">
+        <Card className="shadow-lg animate-fade-in-up" style={{ animationDelay: '400ms' }}>
           <CardHeader>
             <CardTitle className="font-headline text-2xl">Send us a message</CardTitle>
             <CardDescription>Fill out the form and we'll be in touch as soon as possible.</CardDescription>

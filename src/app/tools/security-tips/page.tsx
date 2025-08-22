@@ -36,7 +36,7 @@ export default function SecurityTipsPage() {
 
   return (
     <div className="container mx-auto px-4 py-12 md:py-20 flex justify-center">
-      <Card className="w-full max-w-2xl shadow-lg">
+      <Card className="w-full max-w-2xl shadow-lg animate-fade-in-up">
         <CardHeader className="text-center items-center">
             <div className="p-4 bg-primary/10 rounded-full mb-4">
                 <Lightbulb className="h-12 w-12 text-primary"/>

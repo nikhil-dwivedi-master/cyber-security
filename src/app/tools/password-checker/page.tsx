@@ -46,7 +46,7 @@ export default function PasswordCheckerPage() {
 
   return (
     <div className="container mx-auto px-4 py-12 md:py-20 flex justify-center">
-      <Card className="w-full max-w-2xl shadow-lg">
+      <Card className="w-full max-w-2xl shadow-lg animate-fade-in-up">
         <CardHeader className="text-center">
           <CardTitle className="font-headline text-3xl md:text-4xl">Password Strength Checker</CardTitle>
           <CardDescription>Enter a password to check its strength in real-time.</CardDescription>
