@@ -8,16 +8,10 @@ const nextConfig: NextConfig = {
   eslint: {
     ignoreDuringBuilds: true,
   },
-  images: {
-    remotePatterns: [
-      {
-        protocol: 'https',
-        hostname: 'placehold.co',
-        port: '',
-        pathname: '/**',
-      },
-    ],
-  },
+ images: {
+  domains: ['placehold.co', 'images.unsplash.com'],
+}
+
 };
 
 export default nextConfig;

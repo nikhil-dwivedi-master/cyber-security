@@ -158,7 +158,7 @@ export default function Home() {
             </div>
             <div className="flex justify-center animate-fade-in-up" style={{ animationDelay: '300ms' }}>
                 <Image
-                    src="https://placehold.co/500x500.png"
+                    src="https://images.unsplash.com/photo-1614064641938-3bbee52942c7?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
                     alt="Security professional at work"
                     width={500}
                     height={500}

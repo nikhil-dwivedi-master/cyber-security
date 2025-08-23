@@ -3,10 +3,10 @@ import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import Image from 'next/image';
 
 const teamMembers = [
-  { name: 'Alice Johnson', role: 'Founder & CEO', avatar: 'https://placehold.co/100x100.png', hint: 'professional woman' },
-  { name: 'Bob Williams', role: 'Lead Security Analyst', avatar: 'https://placehold.co/100x100.png', hint: 'professional man' },
-  { name: 'Charlie Brown', role: 'Head of AI Development', avatar: 'https://placehold.co/100x100.png', hint: 'tech expert' },
-  { name: 'Diana Miller', role: 'UX/UI Designer', avatar: 'https://placehold.co/100x100.png', hint: 'creative designer' },
+  { name: 'Nikhil Dwivedi', role: 'Founder & CEO', avatar: 'https://plus.unsplash.com/premium_photo-1682096252599-e8536cd97d2b?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D', hint: 'CEO' },
+  { name: 'Swaproop', role: 'Lead Security Analyst', avatar: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=987&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D', hint: 'professional man' },
+  { name: 'Yashwanth K R', role: 'Head of AI Development', avatar: 'https://plus.unsplash.com/premium_photo-1671656349322-41de944d259b?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8cG9ydHJhaXR8ZW58MHx8MHx8fDA%3D', hint: 'tech expert' },
+  { name: 'Hemanth R', role: 'UX/UI Designer', avatar: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cG9ydHJhaXR8ZW58MHx8MHx8fDA%3D', hint: 'creative designer' },
 ];
 
 export default function AboutPage() {
@@ -23,7 +23,7 @@ export default function AboutPage() {
         <div className="grid md:grid-cols-2 gap-16 mt-16 items-center">
           <div className="flex justify-center">
             <Image 
-              src="https://placehold.co/600x400.png"
+              src="https://images.unsplash.com/photo-1614064641938-3bbee52942c7?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Y3liZXIlMjBzYWZldHl8ZW58MHx8MHx8fDA%3D"
               alt="Our Mission"
               width={600}
               height={400}
@@ -48,7 +48,7 @@ export default function AboutPage() {
           </div>
           <div className="flex justify-center order-1 md:order-2">
             <Image 
-              src="https://placehold.co/600x400.png"
+              src="https://images.unsplash.com/photo-1655036387197-566206c80980?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8Y3liZXIlMjBzYWZldHl8ZW58MHx8MHx8fDA%3D"
               alt="Our Vision"
               width={600}
               height={400}
